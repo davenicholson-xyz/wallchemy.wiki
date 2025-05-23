@@ -10,13 +10,16 @@ This will start the background daemon process listening on the default port of `
 
 ---
 
+
 # Installation
 
 Get it from the Chrome Web Store ...
 
+---
+
 # Usage
 
-Goto wallhaven.cc and click on the [a] or the [b] to change the wallpaper.
+Head over to [wallhaven.cc](https:/wallhaven.cc) and start browsing. Hovering thumbnails will reveal a ![thumb button](/iamges/thumb_button.png) or the [b] to change the wallpaper.
 
 ## Settings
 
