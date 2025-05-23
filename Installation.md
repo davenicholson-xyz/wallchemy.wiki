@@ -1,6 +1,6 @@
-## Wallchemy can be installed on Linux, macOS, and Windows systems. Choose the method appropriate for your operating system below.
+Wallchemy can be installed on Linux, macOS, and Windows systems. Choose the method appropriate for your operating system below.
 
-###Linux/macOS Installation
+### Linux/macOS Installation
 
 #### Method 1: Using install script (recommended)
 ```sh
