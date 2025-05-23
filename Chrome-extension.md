@@ -6,7 +6,7 @@ Ensure you have `wallchemy` [installed](https://github.com/davenicholson-xyz/wal
 wallchemy -daemon
 ```
 
-This will start the background daemon listening on the default port of `2388`. If you require a different port you can use the flag `-port 1234` with the new port.
+This will start the background daemon process listening on the default port of `2388`. If you require a different port you can use the flag `-port 1234` with the new port.
 
 
 ## Installation
