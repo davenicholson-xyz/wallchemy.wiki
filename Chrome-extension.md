@@ -1,6 +1,13 @@
 # Before Starting
 
-Ensure you have `wallchemy` installed and working. 
+Ensure you have `wallchemy` [installed](https://github.com/davenicholson-xyz/wallchemy/wiki/Installation) and working. Once up and running start the wallchemy background daemon by running
+
+```sh
+wallchemy -daemon
+```
+
+This will start the background daemon listening on the default port of `2388`. If you require a different port you can use the flag `-port 1234` with the new port.
+
 
 ## Installation
 
