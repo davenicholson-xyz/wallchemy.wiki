@@ -19,7 +19,7 @@ Get it from the Chrome Web Store ...
 
 # Usage
 
-Head over to [wallhaven.cc](https:/wallhaven.cc) and start browsing. Hovering thumbnails will reveal a ![thumb button](/images/thumb_button.png) or the [b] to change the wallpaper.
+Head over to [wallhaven.cc](https:/wallhaven.cc) and start browsing. Hovering thumbnails will reveal a ![thumb button](https://github.com/davenicholson-xyz/wallchemy/blob/main/images/thumb_button.png?raw=true) or the [b] to change the wallpaper.
 
 ## Settings
 
