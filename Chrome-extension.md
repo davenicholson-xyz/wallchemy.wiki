@@ -8,12 +8,13 @@ wallchemy -daemon
 
 This will start the background daemon process listening on the default port of `2388`. If you require a different port you can use the flag `-port 1234` with the new port.
 
+---
 
-## Installation
+# Installation
 
 Get it from the Chrome Web Store ...
 
-## Usage
+# Usage
 
 Goto wallhaven.cc and click on the [a] or the [b] to change the wallpaper.
 
