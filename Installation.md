@@ -41,7 +41,9 @@ After installation, verify it works by running in PowerShell: `wallchemy --versi
 
 ### Common Issues
 
-#### MacOs
+#### macOS
+
+You may have permission issues running unsigned apps. If this is the case run the following command to allow wallchemy to run.
 
 ```sh
 xattr -d com.apple.quarantine wallmancy
