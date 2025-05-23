@@ -18,7 +18,6 @@ chmod +x wallchemy
 sudo mv wallchemy /usr/local/bin/
 ```
 
-#### Verification
 After installation, verify it works by running: `wallchemy --version`
 
 ### Windows Installation
@@ -35,7 +34,6 @@ irm https://raw.githubusercontent.com/davenicholson-xyz/wallchemy/main/install.p
 
 Visit the [releases page](https://github.com/davenicholson-xyz/wallchemy/releases) and download the appropriate .exe file
 
-Verification
 After installation, verify it works by running in PowerShell: `wallchemy --version`
 
 
