@@ -1,0 +1,1 @@
+Usage info for the chrome extension
