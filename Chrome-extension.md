@@ -28,4 +28,4 @@ Also the full image page will show a  ![page button](https://github.com/davenich
 
 If you needed to use a different port setting other than the default `2388` when starting the background daemon you can change the port in the settings page of the extension popup window.
 
-In order to access NSFW images an API key must be present in your `config.yml` for wallchemy. 
+In order to access NSFW images an API key must be present in your `config.yml` for wallchemy. You can find details on configuration detail [here](https://github.com/davenicholson-xyz/wallchemy?tab=readme-ov-file#configuration)
