@@ -27,3 +27,5 @@ Also the full image page will show a  ![page button](https://github.com/davenich
 ## Settings
 
 If you needed to use a different port setting other than the default `2388` when starting the background daemon you can change the port in the settings page of the extension popup window.
+
+API key info
