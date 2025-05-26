@@ -13,7 +13,7 @@ This will start the background daemon process listening on the default port of `
 
 # Installation
 
-Get it from the Chrome Web Store ...
+The extension can be installed from the (Chrome web store)[https://chromewebstore.google.com/detail/wallchemy-helper/iegfdnonehdmlnmldgkekhmoiplkokbd?utm_source=item-share-cb]
 
 ---
 
